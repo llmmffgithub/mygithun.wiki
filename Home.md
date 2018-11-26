@@ -12,7 +12,7 @@
 实 验 地 点    笃行楼A栋501        
 实 验 成 绩                          
 
-
+https://v.qq.com/x/page/o0712oisqwq.html
 
 教务处制
 2018年11月04日
